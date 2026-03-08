@@ -279,4 +279,5 @@ export const Navbar = ({ setTheme }) => {
       </div>
     </nav>
   );
+  
 };
